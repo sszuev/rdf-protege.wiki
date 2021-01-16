@@ -13,3 +13,6 @@ The following functional features extend the original Protege:
 
 **4)** SPARQL engine tab:
 ![image2](pics/rdf-protege-sparql.png)
+
+**5)** OWL Triple Details component:
+![image2](pics/rdf-protege-triple.png)
